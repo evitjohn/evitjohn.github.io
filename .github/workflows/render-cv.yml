@@ -1,14 +1,8 @@
 name: Render a CV
+# Automatic runs on push are off: the site's _data/cv.yml uses website-only fields
+# (label, summary, award titles) that RenderCV rejects, and the CV page links to the
+# Word-resume PDF instead. Run manually from the Actions tab if needed.
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "_data/cv.yml"
-      - "assets/rendercv/design.yaml"
-      - "assets/rendercv/locale.yaml"
-      - "assets/rendercv/settings.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:
