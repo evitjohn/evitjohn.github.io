@@ -2,10 +2,10 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research and software from my PhD in the Van Loo Lab at MD Anderson Cancer Center.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [research, software]
 horizontal: false
 ---
 

@@ -58,11 +58,13 @@ cv:
         start_date: 2022-05
         end_date: present
         highlights:
-          - "Develop and optimize computational pipelines in R, Python, and Snakemake for analysis of bulk and single-cell DNA sequencing and RNA-seq data across multiple cancer types, including ovarian, oral, renal, lung, and biliary cancers"
-          - "Pioneering a novel single-cell copy number variant (CNV) detection method to resolve intratumoral heterogeneity and inform models of cancer evolution and clonal dynamics"
-          - Integrate multi-omic datasets to characterize how molecular alterations drive cancer progression and metastasis, linking genomic features to clinical phenotypes and patient outcomes"
-          - Apply statistical and computational frameworks to clinical risk stratification using tumor genomic profiles, translating biological findings into clinically actionable insights"
-          - Collaborate within a multidisciplinary research team while independently managing concurrent analysis workflows across diverse cancer cohorts"
+          - "Developing SPLAT (dissertation), an R package that calls absolute integer copy number and per-cell DNA content from tagmentation-based single-cell DNA sequencing, distinguishing whole-genome-doubled and cycling cells"
+          - "First author of a submitted manuscript on subclonal evolution and spatial heterogeneity in intrahepatic cholangiocarcinoma, integrating multi-region sequencing with spatial transcriptomics"
+          - "Analyzing primary and metastatic tumors from 56 patients with oligometastatic clear cell renal cell carcinoma, relating genomic events to systemic-therapy-free survival"
+          - "Studying genomic events and progression of oral premalignant lesions in a prospective brush-biopsy study with high-coverage (~1000x) whole-exome sequencing from 90 patients (~150 samples)"
+          - "Building ARCHERY, an R package that infers the order of genomic events and finds evolutionary trajectories repeated across patient cohorts (Plackett-Luce model, REVOLVER-style transfer learning)"
+          - "Develop and optimize computational pipelines in R, Python, and Snakemake for bulk and single-cell DNA sequencing and RNA-seq across ovarian, oral, renal, and biliary cancers and adenoid cystic carcinoma"
+          - "Built an R Shiny app that lets clinicians refit ASCAT purity and ploidy and view copy-number profiles without rerunning the pipeline"
 
       - company: MD Anderson Cancer Center
         position: Research Data Coordinator, Department of Surgical Oncology
@@ -104,6 +106,23 @@ cv:
           - "Developed a novel questionnaire-based protocol for TMJ disorder assessment"
 
     Publications:
+      - title: "Subclonal Evolution Propels Spatial Heterogeneity in Intrahepatic Cholangiocarcinoma"
+        authors:
+          - Evit John
+          - et al.
+        publisher: Manuscript submitted
+        releaseDate: 2026
+        summary: "First author; submitted"
+
+      - title: "Tracking tumor evolution under treatment"
+        authors:
+          - B. Morris
+          - E.R. John
+          - et al.
+        publisher: Cancer Research (under review)
+        releaseDate: 2026
+        summary: "Review; co-first author"
+
       - title: "Reconstructing oral cavity tumor evolution through brush biopsy"
         authors:
           - Evit John
@@ -143,17 +162,6 @@ cv:
         releaseDate: 2022
         url: https://doi.org/10.1016/j.drugalcdep.2022.109605
         summary: "239:109605"
-
-      - title: "Occurrence of Second Oral Potentially Malignant Disorder following Excision of Primary Lesion"
-        authors:
-          - A. Kudva
-          - M. Kumar
-          - E.R. John
-          - V. Dhara
-        publisher: Journal of Maxillofacial and Oral Surgery
-        releaseDate: 2023
-        url: https://link.springer.com/article/10.1007/s12663-022-01764-9
-        summary: "1-6"
 
       - title: "Evaluation of quality of life in patients surgically treated for potentially malignant oral lesions"
         authors:
@@ -215,13 +223,12 @@ cv:
 
       - title: "Oral and Maxillofacial approach for the treatment of Obstructive Sleep Apnea-Review"
         authors:
-          - S. Gadicherla
+          - G. Srikanth
           - E.R. John
           - K.C. Pentapati
         publisher: Journal of Pharmaceutical Sciences and Research
         releaseDate: 2017
-        url: https://journals.lww.com/jioh/fulltext/2018/10010/evaluation_of_a_new_ergonomic_position_for_the.8.aspx
-        summary: "9(6):840"
+        summary: "9(6):840-844"
 
     Awards:
       - title: Delta Omega Honor Society
@@ -253,17 +260,17 @@ cv:
       - name: Programming
         level: Expert
         icon: fa-solid fa-code
-        keywords: "R (tidyverse, Bioconductor, Rcpp/C++), Python, Snakemake, Bash"
+        keywords: "R (tidyverse, Bioconductor, Rcpp/C++, Shiny, package development), Python, Snakemake, Bash"
 
       - name: Bioinformatics
         level: Expert
         icon: fa-solid fa-dna
-        keywords: "scDNA-seq CNV calling, bulk WES/RNA-seq, spatial transcriptomics, Mutect2, PyClone, ASCAT, CONIPHER"
+        keywords: "scDNA-seq copy-number calling, multi-region WES, FFPE WES, RNA-seq, spatial transcriptomics, Mutect2, ASCAT, PyClone, CONIPHER, evolutionary trajectory inference"
 
       - name: Statistics & ML
         level: Expert
         icon: fa-solid fa-chart-line
-        keywords: "Bayesian inference, survival analysis, mixed models, random forests, XGBoost"
+        keywords: "Bayesian inference, survival analysis, mixed models, Plackett-Luce ranking models, random forests, XGBoost"
 
       - name: HPC & Dev
         level: Proficient
