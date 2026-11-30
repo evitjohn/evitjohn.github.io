@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "A growing collection of your cool projects.",
+          description: "Research and software from my PhD in the Van Loo Lab at MD Anderson Cancer Center.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -405,6 +405,41 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
+            },},{id: "projects-intrahepatic-cholangiocarcinoma",
+          title: 'Intrahepatic cholangiocarcinoma',
+          description: "Subclonal evolution and spatial heterogeneity from multi-region sequencing and spatial transcriptomics",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_icca/";
+            },},{id: "projects-splat",
+          title: 'SPLAT',
+          description: "Absolute copy number and DNA content of single cells from tagmentation-based scDNA-seq (dissertation)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_splat/";
+            },},{id: "projects-archery",
+          title: 'ARCHERY',
+          description: "Inferring the order of genomic events in tumour evolution and finding trajectories that repeat across patients",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_archery/";
+            },},{id: "projects-oral-cancer-evolution-through-brush-biopsy",
+          title: 'Oral cancer evolution through brush biopsy',
+          description: "Non-invasive genomics of oral premalignant lesions and their progression to cancer",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_oral/";
+            },},{id: "projects-ascat-shiny-app",
+          title: 'ASCAT Shiny App',
+          description: "Refit tumour purity and ploidy and see copy-number profiles instantly, without rerunning the pipeline",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_ascat_shiny/";
+            },},{id: "projects-oligometastatic-clear-cell-renal-cell-carcinoma",
+          title: 'Oligometastatic clear cell renal cell carcinoma',
+          description: "Genomic events in primary and metastatic tumours and systemic-therapy-free survival",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_ccrcc/";
+            },},{id: "projects-adenoid-cystic-carcinoma",
+          title: 'Adenoid cystic carcinoma',
+          description: "Genomic subtypes of adenoid cystic carcinoma from FFPE whole-exome sequencing",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_acc/";
             },},{
         id: 'social-cv',
         title: 'CV',
