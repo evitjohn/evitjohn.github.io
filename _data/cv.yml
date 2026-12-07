@@ -32,7 +32,7 @@ cv:
 
       - institution: University of Texas Health Science Center at Houston (UTHealth)
         location: Houston, TX
-        area: Public Health
+        area: Epidemiology
         studyType: MPH
         start_date: 2018
         end_date: 2020
@@ -41,6 +41,7 @@ cv:
           - "Delta Omega Honor Society inductee"
           - "Dr. David W. Martin Memorial Scholarship"
           - "Schull Institute Summer Scholar, 2019"
+          - "Graduate certificates: Advanced Data Science; Genomics and Bioinformatics; Global Health"
 
       - institution: Manipal College of Dental Sciences, Manipal University
         location: Manipal, India
@@ -260,7 +261,7 @@ cv:
       - name: Programming
         level: Expert
         icon: fa-solid fa-code
-        keywords: "R (tidyverse, Bioconductor, Rcpp/C++, Shiny, package development), Python, Snakemake, Bash"
+        keywords: "R (tidyverse, Bioconductor, Rcpp/C++, Shiny, package development), Python, SAS, Stata, Snakemake, Bash"
 
       - name: Bioinformatics
         level: Expert
